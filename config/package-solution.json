@@ -1,0 +1,46 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "File Drag and Drop Bridge By Nemoura",
+    "id": "ecb0cc58-56f7-4445-8053-5646838137c9",
+    "version": "1.0.0.1",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "Youssef El Garmit",
+      "websiteUrl": "https://nemoura.com",
+      "privacyUrl": "https://nemoura.com",
+      "termsOfUseUrl": "https://nemoura.com",
+      "mpnId": "Undefined-1.21.1"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "spfx-file-drag-bridge description"
+      },
+      "longDescription": {
+        "default": "spfx-file-drag-bridge description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "Application Extension - Deployment of custom action",
+        "description": "Deploys a custom action with ClientSideComponentId association",
+        "id": "bcff84f3-66c8-4e79-9f58-5d13ecec419a",
+        "version": "1.0.0.0",
+        "assets": {
+          "elementManifests": [
+            "elements.xml",
+            "4813a8de-e743-4bc2-a6ec-5ffba5695954.xml"
+          ]
+        }
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/spfx-file-drag-bridge.sppkg"
+  }
+}

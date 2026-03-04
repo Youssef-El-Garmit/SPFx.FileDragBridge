@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Elements xmlns="http://schemas.microsoft.com/sharepoint/">
+    <ClientSideComponentInstance
+        Title="FileDragBridge"
+        Location="ClientSideExtension.ListViewCommandSet"
+        ComponentId="4813a8de-e743-4bc2-a6ec-5ffba5695954"
+        Properties=""
+        ListTemplateId="101"
+        WebTemplateId=""
+        Sequence="0">
+    </ClientSideComponentInstance>
+    <ClientSideComponentInstance
+        Title="FileDragBridgeList"
+        Location="ClientSideExtension.ListViewCommandSet"
+        ComponentId="4813a8de-e743-4bc2-a6ec-5ffba5695954"
+        Properties=""
+        ListTemplateId="100"
+        WebTemplateId=""
+        Sequence="0">
+    </ClientSideComponentInstance>
+</Elements>

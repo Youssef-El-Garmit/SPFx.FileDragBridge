@@ -1,0 +1,67 @@
+.dialogContainer {
+  :global(.ms-Dialog-main) {
+    border-radius: 8px;
+    overflow: hidden;
+  }
+  :global(.ms-Dialog-header) {
+    border-radius: 8px 8px 0 0;
+  }
+  :global(.ms-Button--primary),
+  :global(.ms-Button) {
+    border-radius: 6px;
+  }
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 0 4px;
+}
+
+.fileIconLoader {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 16px;
+  height: 16px;
+  vertical-align: middle;
+  box-sizing: border-box;
+
+  :global(.ms-Spinner) {
+    width: 16px;
+    height: 16px;
+  }
+  :global(.ms-Spinner-circle) {
+    width: 16px;
+    height: 16px;
+  }
+}
+
+.summary {
+  font-size: 13px;
+  color: #605e5c;
+  margin-right: auto;
+}
+
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 12px;
+  padding-top: 12px;
+  margin-top: 8px;
+  border-top: 1px solid #edebe9;
+}
+
+.dragGhost {
+  pointer-events: none;
+}
+
+.rowDragAllowed {
+  cursor: grab;
+}
+
+.rowDragBlocked {
+  cursor: not-allowed;
+}

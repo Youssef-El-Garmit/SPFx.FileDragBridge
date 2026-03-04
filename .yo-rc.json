@@ -1,0 +1,19 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "20.19.1",
+    "sdksVersions": {},
+    "version": "1.21.1",
+    "libraryName": "spfx-file-drag-bridge",
+    "libraryId": "ecb0cc58-56f7-4445-8053-5646838137c9",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "spfx-file-drag-bridge",
+    "solutionShortDescription": "spfx-file-drag-bridge description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "extension",
+    "extensionType": "ListViewCommandSet"
+  }
+}

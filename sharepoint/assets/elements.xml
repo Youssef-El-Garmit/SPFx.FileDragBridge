@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Elements xmlns="http://schemas.microsoft.com/sharepoint/">
+    <!-- Document library (101) -->
+    <CustomAction
+        Title="FileDragBridge"
+        RegistrationId="101"
+        RegistrationType="List"
+        Location="ClientSideExtension.ListViewCommandSet"
+        Rights="AddListItems"
+        ClientSideComponentId="4813a8de-e743-4bc2-a6ec-5ffba5695954"
+        ClientSideComponentProperties="{}">
+    </CustomAction>
+    <!-- Custom list (100) - for testing visibility -->
+    <CustomAction
+        Title="FileDragBridgeList"
+        RegistrationId="100"
+        RegistrationType="List"
+        Location="ClientSideExtension.ListViewCommandSet"
+        Rights="AddListItems"
+        ClientSideComponentId="4813a8de-e743-4bc2-a6ec-5ffba5695954"
+        ClientSideComponentProperties="{}">
+    </CustomAction>
+</Elements>

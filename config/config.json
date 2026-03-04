@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "file-drag-bridge-command-set": {
+      "components": [
+        {
+          "entrypoint": "./lib/extensions/fileDragBridge/FileDragBridgeCommandSet.js",
+          "manifest": "./src/extensions/fileDragBridge/FileDragBridgeCommandSet.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "FileDragBridgeCommandSetStrings": "lib/extensions/fileDragBridge/loc/{locale}.js"
+  }
+}
