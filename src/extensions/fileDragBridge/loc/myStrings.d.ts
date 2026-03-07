@@ -10,6 +10,7 @@ declare interface IFileDragBridgeCommandSetStrings {
   ColumnFileType: string;
   ColumnName: string;
   DocumentFallbackName: string;
+  TooltipOctetStreamLargeFile: string;
 }
 
 declare module 'FileDragBridgeCommandSetStrings' {

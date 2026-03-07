@@ -2,6 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
   "solution": {
     "name": "File Drag and Drop Bridge By Nemoura",
+    "webApiPermissionRequests": [
+      {
+        "resource": "Microsoft Graph",
+        "scope": "Sites.Read.All"
+      }
+    ],
     "id": "ecb0cc58-56f7-4445-8053-5646838137c9",
     "version": "1.0.0.1",
     "includeClientSideAssets": true,

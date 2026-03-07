@@ -10,6 +10,7 @@ define([], function() {
     "ErrorGeneric": "Échec du chargement du fichier.",
     "ColumnFileType": "Type de fichier",
     "ColumnName": "Nom",
-    "DocumentFallbackName": "Document"
+    "DocumentFallbackName": "Document",
+    "TooltipOctetStreamLargeFile": "Pour les fichiers de plus de 1 Mo, ce mode ne fonctionne pas."
   };
 });

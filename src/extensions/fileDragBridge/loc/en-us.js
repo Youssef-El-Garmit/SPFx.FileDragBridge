@@ -10,6 +10,7 @@ define([], function() {
     "ErrorGeneric": "Failed to load file.",
     "ColumnFileType": "File Type",
     "ColumnName": "Name",
-    "DocumentFallbackName": "Document"
+    "DocumentFallbackName": "Document",
+    "TooltipOctetStreamLargeFile": "For files larger than 1 MB this mode doesn't work."
   };
 });

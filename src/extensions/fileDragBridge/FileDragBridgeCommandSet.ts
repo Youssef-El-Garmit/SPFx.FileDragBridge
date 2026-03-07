@@ -11,7 +11,6 @@ import {
 import * as React from 'react';
 import * as ReactDom from 'react-dom';
 import { FileDragBridgeDialog } from './components/FileDragBridgeDialog';
-import type { IFileDragBridgeDialogProps } from './components/FileDragBridgeDialog';
 import type { IDialogStrings } from './components/FileDragBridgeDialog.types';
 import { createDialogHost } from './createDialogHost';
 import { initializeFileTypeIcons } from '@fluentui/react-file-type-icons';
@@ -31,7 +30,8 @@ const getDialogStrings = (): IDialogStrings => ({
   errorAuth: loc.ErrorAuth,
   errorGeneric: loc.ErrorGeneric,
   columnFileType: loc.ColumnFileType,
-  columnName: loc.ColumnName
+  columnName: loc.ColumnName,
+  tooltipOctetStreamLargeFile: loc.TooltipOctetStreamLargeFile
 });
 
 export default class FileDragBridgeCommandSet extends BaseListViewCommandSet<Record<string, unknown>> {
@@ -91,18 +91,20 @@ export default class FileDragBridgeCommandSet extends BaseListViewCommandSet<Rec
     const host = createDialogHost();
     const spHttpClient = this.context.serviceScope.consume(SPHttpClient.serviceKey);
     const webAbsoluteUrl = this.context.pageContext.web.absoluteUrl;
-    const props: IFileDragBridgeDialogProps = {
-      hidden: false,
-      onDismiss: () => {
-        ReactDom.unmountComponentAtNode(host);
-        if (host.parentNode) host.parentNode.removeChild(host);
-      },
-      items,
-      spHttpClient,
-      webAbsoluteUrl,
-      strings: getDialogStrings()
-    };
-    ReactDom.render(React.createElement(FileDragBridgeDialog, props), host);
+    ReactDom.render(
+      React.createElement(FileDragBridgeDialog, {
+        hidden: false,
+        onDismiss: () => {
+          ReactDom.unmountComponentAtNode(host);
+          if (host.parentNode) host.parentNode.removeChild(host);
+        },
+        items,
+        spHttpClient,
+        webAbsoluteUrl,
+        strings: getDialogStrings()
+      }),
+      host
+    );
   }
 
 }
